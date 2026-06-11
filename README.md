@@ -355,7 +355,3 @@ This script is useful for:
 * Creating access PDFs from image files
 
 ---
-
-## 📄 License
-
-Use or modify as needed for archival, research, and digitization workflows.
